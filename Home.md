@@ -30,13 +30,3 @@ flowchart LR
 | Bugs, Fixes & Blockers | [Repository Issues](https://github.com/Colorado-Startups/leaderbeard/issues) |
 | Live MCP Endpoint | `https://coloradostartups.org/mcp/leaderbeard` |
 | Official MCP Registry | `io.github.Colorado-Startups/leaderbeard` |
-
-## Canonical Character Art (Brand Decision 141)
-
-| Asset | Canonical Source |
-| --- | --- |
-| Portrait (`512x512` Web) | ![Leaderbeard](https://coloradostartups.org/art/avatars/leaderbeard.png) ([`coloradostartups.org/art/avatars/leaderbeard.png`](https://coloradostartups.org/art/avatars/leaderbeard.png)) |
-| Master (`1024x1024` PNG) | [`character-kit/avatars/leaderbeard-1024.png`](https://github.com/Colorado-Startups/character-kit/blob/main/avatars/leaderbeard-1024.png) |
-| Wide Brand Card (`1280x640`) | [`brand/dist/social/leaderbeard.jpg`](https://github.com/Colorado-Startups/brand/blob/main/dist/social/leaderbeard.jpg) |
-
-**Sync rule:** `Colorado-Startups/brand` owns wide cards, keeper stills, and Rive scenes; `Colorado-Startups/character-kit` owns `512`/`1024` gold-octagon avatars and SHA-256 `avatars/manifest.json`. Replaced placeholder Linux icons in `desktop-linux/src-tauri/icons/*` with the canonical Leaderbeard gold-octagon avatar (`leaderbeard#41`). Wide card promoted to `Colorado-Startups/brand` (`dist/social/leaderbeard.jpg`).
